@@ -1,0 +1,36 @@
+2026-03-26 02:45:40.663 [main] INFO  com.gameserver.game.GameRegistry - Game registered: game-xyz (TIC_TAC_TOE)
+2026-03-26 02:45:40.676 [main] INFO  com.gameserver.game.GameRegistry - Game registered: game-xyz (TIC_TAC_TOE)
+2026-03-26 02:45:40.680 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game active-1
+2026-03-26 02:45:40.682 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game active-1
+2026-03-26 02:45:40.682 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game game-xyz
+2026-03-26 02:45:40.685 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game game-xyz
+2026-03-26 02:45:40.686 [main] INFO  com.gameserver.game.GameRegistry - Game registered: game-xyz (TIC_TAC_TOE)
+2026-03-26 02:45:40.686 [main] INFO  com.gameserver.game.GameRegistry - Game registered: active-1 (TIC_TAC_TOE)
+2026-03-26 02:45:40.686 [main] INFO  com.gameserver.game.GameRegistry - Purged 1 finished games
+2026-03-26 02:45:40.697 [main] INFO  com.gameserver.game.GameRegistry - Game registered: game-xyz (TIC_TAC_TOE)
+2026-03-26 02:45:40.697 [main] INFO  com.gameserver.game.GameRegistry - Game removed: game-xyz
+2026-03-26 02:45:40.715 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.715 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.719 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.720 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.725 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.725 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.728 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.729 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.732 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.732 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.737 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.737 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.739 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.739 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.742 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.743 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.746 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.746 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.748 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.750 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.751 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.755 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.755 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
+2026-03-26 02:45:40.756 [main] INFO  com.gameserver.game.TicTacToeGame - Player Alice joined game test-game-1
+2026-03-26 02:45:40.758 [main] INFO  com.gameserver.game.TicTacToeGame - Player Bob joined game test-game-1
